@@ -1,0 +1,20 @@
+{
+    "expected_keywords": [
+        {
+            "time_seconds": 21,
+            "keyword": "short"
+        },
+        {
+            "time_seconds": 56,
+            "keyword": "left"
+        },
+        {
+            "time_seconds": 76,
+            "keyword": "right"
+        },
+        {
+            "time_seconds": 95,
+            "keyword": "make"
+        }
+    ]
+}

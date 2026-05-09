@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(ffmpeg:*)",
+      "WebSearch",
+      "Bash(find:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:swiftpackageindex.com)",
+      "mcp__xcodebuildmcp__discover_projs",
+      "mcp__xcodebuildmcp__list_sims",
+      "mcp__xcodebuildmcp__session-set-defaults",
+      "mcp__xcodebuildmcp__list_schemes",
+      "mcp__xcodebuildmcp__build_run_sim",
+      "mcp__xcodebuildmcp__start_sim_log_cap",
+      "mcp__xcodebuildmcp__screenshot",
+      "Bash(xcrun simctl addmedia:*)",
+      "mcp__xcodebuildmcp__tap",
+      "mcp__xcodebuildmcp__describe_ui",
+      "mcp__xcodebuildmcp__stop_sim_log_cap",
+      "mcp__xcodebuildmcp__build_sim",
+      "mcp__xcodebuildmcp__launch_app_sim",
+      "mcp__xcodebuildmcp__session-show-defaults",
+      "Bash(xcodebuild:*)",
+      "Bash(git ls-remote:*)"
+    ]
+  }
+}
